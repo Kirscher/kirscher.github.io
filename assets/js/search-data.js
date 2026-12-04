@@ -124,6 +124,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_11/";
+            },},{id: "news-tmlr-paper-at-the-ellis-unconference-2026",
+          title: 'TMLR paper at the ELLIS UnConference 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_12/";
             },},{
         id: 'social-email',
         title: 'email',
