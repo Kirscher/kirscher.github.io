@@ -114,8 +114,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_8/";
-            },},{id: "news-featured-in-miccai-2026-quot-presenting-today-quot",
-          title: 'Featured in MICCAI 2026 &amp;quot;Presenting Today&amp;quot;',
+            },},{id: "news-featured-in-miccai-2026-presenting-today",
+          title: 'Featured in MICCAI 2026 &quot;Presenting Today&quot;',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_10/";
