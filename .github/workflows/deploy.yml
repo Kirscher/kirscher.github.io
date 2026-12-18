@@ -100,6 +100,8 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+      - name: Validate metadata JSON-LD ✅
+        run: python3 bin/check_metadata.py
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss

@@ -11,4 +11,4 @@ Our paper **Lost in the Folds: When Cross-Validation Is Not a Deep Ensemble for 
 - Preprint: [arXiv:2605.18329](https://arxiv.org/abs/2605.18329)
 - Code: [github.com/Kirscher/LostInFolds](https://github.com/Kirscher/LostInFolds)
 
-<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7466113240385691648?collapsed=1" height="670" width="504" frameborder="0" allowfullscreen="" title="Post intégré"></iframe>
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7466113240385691648?collapsed=1" style="width: 100%; max-width: 504px; height: 670px;" frameborder="0" allowfullscreen="" title="Post intégré"></iframe>
