@@ -158,6 +158,13 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=jDwOJN4AAAAJ", "_blank");
         },
       },{
+        id: 'social-hal',
+        title: 'HAL',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://cv.hal.science/tristan-kirscher", "_blank");
+        },
+      },{
         id: 'social-rss',
         title: 'RSS Feed',
         section: 'Socials',
