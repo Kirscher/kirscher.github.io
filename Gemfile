@@ -4,7 +4,9 @@ gem 'jekyll'
 
 # Core plugins that directly affect site building
 group :jekyll_plugins do
-    gem 'jekyll-3rd-party-libraries'
+    gem 'jekyll-3rd-party-libraries',
+        git: "https://github.com/Kirscher/jekyll-3rd-party-libraries.git",
+        ref: "7c4855d5865fcc21dafa6e445ccdf67c28a8f969"
     gem 'jekyll-archives-v2'
     gem 'jekyll-cache-bust'
     gem 'jekyll-email-protect'
@@ -35,7 +37,7 @@ group :other_plugins do
     gem 'httparty'
     gem 'observer'       # used by jekyll-scholar
     gem 'ostruct'        # used by jekyll-twitter-plugin
-    # gem 'terser'         # used by jekyll-terser
+    gem 'terser'         # used by jekyll-terser; listed explicitly so Bundler can resolve the git gem
     # gem 'unicode_utils' -- should be already installed by jekyll
     # gem 'webrick' -- should be already installed by jekyll
 end
