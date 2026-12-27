@@ -11,4 +11,6 @@ _site
 assets/libs/
 assets/rendercv/rendercv_output/*.typ
 node_modules/
+reports/
+research_notes/
 vendor
