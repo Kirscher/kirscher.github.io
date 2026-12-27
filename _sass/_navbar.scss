@@ -59,6 +59,18 @@
     color: var(--global-text-color);
   }
 
+  .navbar-brand.with-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .brand-logo {
+      flex: none;
+      width: 1.75rem;
+      height: 1.75rem;
+    }
+  }
+
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
 

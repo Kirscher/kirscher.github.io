@@ -37,6 +37,18 @@
   mjx-container[jax="CHTML"][display="true"] {
     display: unset;
   }
+
+  &.with-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    .title-logo {
+      flex: none;
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+  }
 }
 
 .post-list {

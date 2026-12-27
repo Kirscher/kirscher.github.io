@@ -3,7 +3,16 @@ layout: default
 ---
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">
+    <h1 class="post-title with-logo">
+      {% if site.icon.size > 4 %}
+        <img
+          src="{{ site.icon | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+          class="title-logo"
+          alt=""
+          width="40"
+          height="40"
+        >
+      {% endif %}
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
