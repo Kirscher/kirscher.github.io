@@ -9,6 +9,20 @@
   content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"
 >
 
+<!-- Fallback only: frame-ancestors must be sent as an HTTP header; replace when fronted by a CDN. -->
+<script>
+  if (window.top !== window.self) {
+    const breakOut = () => {
+      try {
+        window.top.location = window.self.location;
+      } catch (e) {}
+    };
+    breakOut();
+    window.addEventListener("pointerdown", breakOut, { once: true, capture: true });
+    window.addEventListener("keydown", breakOut, { once: true, capture: true });
+  }
+</script>
+
 <!-- Bootstrap & MDB -->
 <link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}">
 <link
