@@ -75,57 +75,57 @@ ninja.data = [{
           
         },
       },{id: "news-started-phd-at-the-university-of-strasbourg",
-          title: 'Started PhD at the University of Strasbourg',
+          title: "Started PhD at the University of Strasbourg",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
             },},{id: "news-paper-accepted-at-miccai-2025",
-          title: 'Paper accepted at MICCAI 2025',
+          title: "Paper accepted at MICCAI 2025",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2/";
             },},{id: "news-1st-place-at-miccai-2025-curvas-pdacvi-challenge",
-          title: '1st Place at MICCAI 2025 CURVAS-PDACVI Challenge',
+          title: "1st Place at MICCAI 2025 CURVAS-PDACVI Challenge",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3/";
             },},{id: "news-awarded-the-cnrs-gdr-iasis-doctoral-mobility-grant",
-          title: 'Awarded the CNRS GdR IASIS Doctoral Mobility Grant',
+          title: "Awarded the CNRS GdR IASIS Doctoral Mobility Grant",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_4/";
             },},{id: "news-research-visit-to-dkfz-heidelberg-january-may-2026",
-          title: 'Research visit to DKFZ Heidelberg (January–May 2026)',
+          title: "Research visit to DKFZ Heidelberg (January–May 2026)",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5/";
             },},{id: "news-paper-accepted-at-midl-2026",
-          title: 'Paper accepted at MIDL 2026',
+          title: "Paper accepted at MIDL 2026",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_6/";
             },},{id: "news-paper-early-accepted-at-miccai-2026-top-9",
-          title: 'Paper early accepted at MICCAI 2026 (top 9%)',
+          title: "Paper early accepted at MICCAI 2026 (top 9%)",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_7/";
             },},{id: "news-paper-accepted-at-tmlr",
-          title: 'Paper accepted at TMLR',
+          title: "Paper accepted at TMLR",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_8/";
             },},{id: "news-featured-in-miccai-2026-presenting-today",
-          title: 'Featured in MICCAI 2026 &quot;Presenting Today&quot;',
+          title: "Featured in MICCAI 2026 \"Presenting Today\"",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_10/";
             },},{id: "news-1st-place-at-the-miccai-educational-challenge-2026",
-          title: '1st Place at the MICCAI Educational Challenge 2026',
+          title: "1st Place at the MICCAI Educational Challenge 2026",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_11/";
             },},{id: "news-tmlr-paper-at-the-ellis-unconference-2026",
-          title: 'TMLR paper at the ELLIS UnConference 2026',
+          title: "TMLR paper at the ELLIS UnConference 2026",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_12/";
