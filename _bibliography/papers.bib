@@ -1,6 +1,24 @@
 ---
 ---
 
+@inproceedings{kirscher2027nodule,
+  abbr      = {BVM},
+  title     = {Do {3D} {CT} Vision-Language Models See the Nodule? Paired Finding Insertion as a Label-free Audit},
+  author    = {Koser, Niklas C. and Kirscher, Tristan and Finck, Marten J. and Pirk, Soren},
+  booktitle = {Bildverarbeitung für die Medizin 2027, Informatik aktuell},
+  address   = {Hannover, Germany},
+  year      = {2027},
+  month     = mar,
+  note      = {BVM 2027 · Oral · Co-first author},
+  hal       = {hal-05918405},
+  arxiv     = {2611.40796},
+  pdf       = {https://hal.science/hal-05918405v1/file/paper.pdf},
+  website   = {https://nkoser.github.io/ct-vlm-audit/},
+  abstract  = {Benchmarks for 3D CT Vision-language Models (VLMs) assess agreement with radiology reports, but not whether the answer responds to the finding itself, which requires controlled image manipulation. We therefore insert lung nodules (our main focus), plus pleural effusions and pneumothoraces of controlled size and attenuation into public chest CTs. For seven public VLMs, we ask whether the finding is present in each modified CT, its original, and a sham edit of the same region, and use the log-odds of yes versus no as presence score. MedGemma 1.5 and the general-purpose Qwen3-VL assigned a higher presence score to more than 90 % of CTs with an inserted 20 mm nodule than to the same CT without it, but separated CTs with and without such a nodule with AUCs of only 0.72 and 0.76. This score increase was small relative to the score variation between patients, and a Gaussian approximation reproduced AUCs with a mean error of 0.02. Four models, including CT-CHAT, responded no more to inserted nodules than to shams. Nodules remained in their inputs, and transplanted real nodules evoked no response either. However, CT-CHAT achieved an AUC of 0.72 on real nodules from its training domain, which persisted after their removal. Real AUCs on annotated LIDC-IDRI nodules and CT-RATE effusions were rank-correlated with synthetic AUCs across 14 model-finding pairs (pooled Spearman rho = 0.79). Report-based benchmarks can thus credit detection that a paired audit refutes.},
+  preview   = {bvm2027.png},
+  bibtex_show = {true}
+}
+
 @article{kirscher2026rethinking,
   abbr      = {TMLR},
   title     = {Rethinking Post-Hoc Calibration in Semantic Segmentation},
