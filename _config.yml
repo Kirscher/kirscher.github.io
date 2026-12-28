@@ -122,7 +122,6 @@ giscus:
 
 # Disqus comments (DEPRECATED)
 disqus_shortname: # disabled
-external_sources:
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -178,11 +177,9 @@ exclude:
   - Gemfile.lock
   - INSTALL.md
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
   - mise.toml
-  - requirements.txt
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -200,9 +197,7 @@ plugins:
   - jekyll-cache-bust
   - jekyll-email-protect
   - jekyll-feed
-  - jekyll-get-json
   - jekyll-imagemagick
-  - jekyll-jupyter-notebook
   - jekyll-link-attributes
   - jekyll-minifier
   - jekyll-paginate-v2
@@ -210,10 +205,7 @@ plugins:
   - jekyll/scholar
   - jekyll-sitemap
   - jekyll-socials
-  - jekyll-tabs
   - jekyll-terser
-  - jekyll-toc
-  - jekyll-twitter-plugin
   - jemoji
 
 # Sitemap settings
@@ -291,8 +283,6 @@ scholar:
 enable_publication_badges:
   altmetric: false # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: false # Dimensions badge (Customization options: https://badge.dimensions.ai/)
-  google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
@@ -310,11 +300,9 @@ filtered_bibtex_keywords:
     code,
     dimensions,
     eprint,
-    google_scholar_id,
     github_repo,
     hal,
     html,
-    inspirehep_id,
     pdf,
     pmid,
     poster,
@@ -348,10 +336,9 @@ external_links:
 # Responsive WebP Images
 # -----------------------------------------------------------------------------
 
-# MAKE SURE imagemagick is installed and on your PATH before enabling imagemagick. In a terminal, run:
-#   convert -version
+# ImageMagick is installed in CI and the dev container.
 imagemagick:
-  enabled: false # disabled locally (ImageMagick not installed); enable in CI/production
+  enabled: true
   widths:
     - 480
     - 800
@@ -630,11 +617,3 @@ third_party_libraries:
       css: "https://cdn.jsdelivr.net/npm/venobox@{{version}}/dist/venobox.min.css"
       js: "https://cdn.jsdelivr.net/npm/venobox@{{version}}/dist/venobox.min.js"
     version: "2.1.8"
-
-# -----------------------------------------------------------------------------
-# Get external JSON data
-# -----------------------------------------------------------------------------
-
-jekyll_get_json: []
-
-jsonresume: []

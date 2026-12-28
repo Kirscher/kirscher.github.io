@@ -18,6 +18,7 @@ codeBlocks.forEach(function (codeBlock) {
     copyButton.ariaLabel = "Copy code to clipboard";
     copyButton.innerText = "Copy";
     copyButton.innerHTML = '<i class="fa-solid fa-clipboard"></i>';
+    codeBlock.setAttribute("tabindex", "0");
 
     // get code from code block and copy to clipboard
     copyButton.addEventListener("click", function () {

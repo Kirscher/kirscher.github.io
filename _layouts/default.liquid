@@ -10,7 +10,11 @@
       {% else %}
         {% assign redirect = page.redirect | relative_url %}
       {% endif %}
-      <meta http-equiv="refresh" content="3; url={{ redirect }}">
+      <script>
+        setTimeout(function () {
+          window.location.href = {{ redirect | jsonify }};
+        }, 3000);
+      </script>
     {% endif %}
     {% include head.liquid %}
   </head>
