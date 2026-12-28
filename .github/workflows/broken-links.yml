@@ -39,4 +39,5 @@ jobs:
         with:
           fail: true
           lycheeVersion: v0.25.0
-          args: --user-agent 'Mozilla/5.0' --max-retries 2 --retry-wait-time 2 --accept-timeouts --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2025-05-06-dsai-workshop-icube.md --verbose --no-progress './_pages/*.md' './_posts/*.md' './_news/*.md'
+          # conferences.miccai.org returns 403 to GitHub-hosted runners.
+          args: --user-agent 'Mozilla/5.0' --max-retries 2 --retry-wait-time 2 --accept-timeouts --accept '100..=103,200..=299,403' --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2025-05-06-dsai-workshop-icube.md --verbose --no-progress './_pages/*.md' './_posts/*.md' './_news/*.md'
