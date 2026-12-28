@@ -15,6 +15,6 @@ Presentation given at the **Data Science and Artificial Intelligence Workshop** 
 
 Below you can find the slides from my presentation.
 
-<object data="{{ '/assets/pdf/2025_06_05_DSAI_Workshop_Kirscher.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
+<object data="{{ '/assets/pdf/2025_06_05_DSAI_Workshop_Kirscher.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px" title="Workshop presentation slides (PDF)">
   <p>PDF cannot be displayed. <a href="{{ '/assets/pdf/2025_06_05_DSAI_Workshop_Kirscher.pdf' | relative_url }}">Download the presentation</a>.</p>
 </object>
